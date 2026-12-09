@@ -216,18 +216,25 @@
     nextBtn = $("#nextBtn");
     backBtn = $("#backBtn");
 
-    fetch("config.json").then(function (r) { return r.json(); }).then(function (cfg) {
+    function applyConfig(cfg) {
       state.config = cfg;
       renderServices();
       $("#workingHours").textContent = cfg.workingHours || "";
       bindWhatsApp();
       observeReveals();
+    }
+
+    fetch("config.json").then(function (r) { return r.json(); }).then(function (local) {
+      applyConfig(local);
+      fetch("https://goodmsabvcvc-eng.github.io/akstore/config.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : null; }).then(function (remote) {
+        if (remote && remote.services && JSON.stringify(remote) !== JSON.stringify(local)) applyConfig(remote);
+      }).catch(function () {});
     });
 
     function bindWhatsApp() {
       var url = waLink(generalMessage());
-      $("#contactWhatsApp").addEventListener("click", function () { window.open(url, "_blank", "noopener"); });
-      $("#waFloat").addEventListener("click", function () { window.open(url, "_blank", "noopener"); });
+      $("#contactWhatsApp").onclick = function () { window.open(url, "_blank", "noopener"); };
+      $("#waFloat").onclick = function () { window.open(url, "_blank", "noopener"); };
     }
 
     $("#modalClose").addEventListener("click", closeModal);
