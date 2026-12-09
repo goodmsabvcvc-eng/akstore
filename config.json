@@ -203,7 +203,7 @@
       "icon": "bill",
       "name": "سداد الفواتير بسعر رمزي",
       "desc": "تسديد فواتير Starlink بسرعة وأمان وبسعر رمزي منافس.",
-      "price": null,
+      "price": "25$",
       "fields": [
         {
           "key": "name",
