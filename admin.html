@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحة التحكم — AK Store</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-body">
+
+<div class="admin-wrap" id="loginView">
+  <div class="admin-card login-card">
+    <img src="assets/logo.png" alt="AK Store" class="admin-logo">
+    <h1>لوحة التحكم</h1>
+    <p class="admin-sub">إدارة محتوى الموقع</p>
+    <label class="admin-label" for="passInput">كلمة المرور</label>
+    <input type="password" id="passInput" class="admin-input" autocomplete="current-password" placeholder="••••••••">
+    <p class="admin-error" id="loginError" hidden>كلمة المرور غير صحيحة.</p>
+    <button class="btn btn-primary admin-btn" id="loginBtn">دخول</button>
+  </div>
+</div>
+
+<div class="admin-wrap" id="editorView" hidden>
+  <header class="admin-topbar">
+    <div class="admin-topbar-title">
+      <img src="assets/logo.png" alt="" class="admin-logo-sm">
+      <strong>لوحة التحكم</strong>
+    </div>
+    <div class="admin-topbar-actions">
+      <span class="admin-status" id="saveStatus"></span>
+      <button class="btn btn-primary admin-btn-sm" id="saveBtn">حفظ التعديلات</button>
+      <button class="btn btn-ghost admin-btn-sm" id="logoutBtn">خروج</button>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-card">
+      <h2>النصوص العامة</h2>
+      <label class="admin-label" for="edSlogan">الشعار النصي (يظهر في الواجهة)</label>
+      <input class="admin-input" id="edSlogan">
+      <label class="admin-label" for="edHours">ساعات العمل</label>
+      <input class="admin-input" id="edHours">
+    </section>
+
+    <section class="admin-card">
+      <h2>شبكات USDT</h2>
+      <p class="admin-hint">سطر لكل شبكة. تُطبَّق على نماذج شراء وبيع وتحويل USDT.</p>
+      <textarea class="admin-input admin-textarea" id="edNetworks" rows="5"></textarea>
+    </section>
+
+    <section class="admin-card">
+      <h2>طرق الدفع والاستلام</h2>
+      <p class="admin-hint">سطر لكل طريقة. تُطبَّق على نموذجي شراء وبيع USDT.</p>
+      <textarea class="admin-input admin-textarea" id="edPayMethods" rows="7"></textarea>
+    </section>
+
+    <section class="admin-card">
+      <h2>الخدمات والأسعار</h2>
+      <p class="admin-hint">اترك السعر فارغاً ليظهر للعميل "اطلب عرض السعر".</p>
+      <div id="servicesEditor"></div>
+    </section>
+  </main>
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

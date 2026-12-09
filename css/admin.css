@@ -1,0 +1,38 @@
+/* ---------- admin panel ---------- */
+.admin-body{min-height:100vh;background:var(--bg, #0A1428)}
+.admin-wrap{min-height:100vh;display:flex;flex-direction:column}
+#loginView{align-items:center;justify-content:center;padding:1.2rem}
+.admin-card{
+  background:rgba(13,25,48,.85);border:1px solid var(--line);border-radius:20px;
+  padding:1.4rem;width:100%;max-width:34rem;margin:0 auto 1.2rem;
+}
+.login-card{max-width:22rem;text-align:center;padding:2rem 1.6rem}
+.admin-logo{width:64px;height:64px;border-radius:16px;margin:0 auto .8rem;display:block}
+.admin-logo-sm{width:30px;height:30px;border-radius:8px}
+.login-card h1{font-size:1.3rem;margin:0 0 .2rem}
+.admin-sub{color:var(--muted);font-size:.85rem;margin:0 0 1.4rem}
+.admin-label{display:block;text-align:right;font-size:.82rem;font-weight:700;margin:.9rem 0 .35rem;color:var(--text)}
+.admin-input{
+  width:100%;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;
+  padding:.7rem .9rem;color:var(--text);font-family:inherit;font-size:.95rem;
+}
+.admin-input:focus{outline:none;border-color:var(--turq)}
+.admin-textarea{resize:vertical;line-height:1.9}
+.admin-error{color:#FF7A7A;font-size:.82rem;margin:.5rem 0 0}
+.admin-btn{width:100%;margin-top:1.1rem;justify-content:center}
+.admin-btn-sm{padding:.45rem 1rem;font-size:.85rem}
+.admin-hint{color:var(--muted);font-size:.8rem;margin:.1rem 0 .5rem}
+.admin-card h2{font-size:1.02rem;margin:0 0 .4rem}
+.admin-topbar{
+  display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;
+  padding:.8rem 1rem;border-bottom:1px solid var(--line);background:rgba(8,17,34,.9);
+  position:sticky;top:0;z-index:10;backdrop-filter:blur(8px);
+}
+.admin-topbar-title{display:flex;align-items:center;gap:.5rem}
+.admin-topbar-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.admin-status{font-size:.8rem;color:var(--muted)}
+.admin-status.ok{color:var(--turq)}
+.admin-status.bad{color:#FF7A7A}
+.admin-main{width:100%;max-width:34rem;margin:0 auto;padding:1.2rem 1rem 3rem}
+.svc-editor{border:1px solid var(--line);border-radius:14px;padding:.7rem .9rem;margin-top:.7rem}
+.svc-editor summary{cursor:pointer;font-weight:700;font-size:.92rem}
