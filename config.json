@@ -14,17 +14,90 @@
       "price": null,
       "note": "الصور لا تُرفق في هذا النموذج: بعد أن يفتح واتساب، أرفق في المحادثة صورة ملصق الكرتون، وصورة الرقم التسلسلي من الطبق، وصورة الفاتورة إن توفّرت.",
       "fields": [
-        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
-        {"key": "phone", "label": "رقم هاتفك للتواصل", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
-        {"key": "kit", "label": "رقم الطبق (KIT) — من ملصق الكرتون", "type": "text", "required": true, "placeholder": "اكتب الرقم، وأرفق صورة الملصق في واتساب"},
-        {"key": "serial", "label": "الرقم التسلسلي — من الطبق نفسه", "type": "text", "required": true, "placeholder": "اكتب الرقم، وأرفق صورته من الطبق في واتساب"},
-        {"key": "account_name", "label": "الاسم المسجَّل به حساب الجهاز", "type": "text", "required": true, "placeholder": "الاسم كما يظهر في الحساب"},
-        {"key": "account_number", "label": "رقم الحساب", "type": "text", "required": true, "placeholder": "رقم حساب ستارلينك"},
-        {"key": "card_last4", "label": "آخر 4 أرقام من البطاقة المرتبطة بالحساب أو المستخدمة في التفعيل", "type": "text", "required": true, "placeholder": "مثال: 1234"},
-        {"key": "activation_country", "label": "دولة التفعيل أو عنوان الشحن", "type": "text", "required": true, "placeholder": "مثال: السعودية"},
-        {"key": "account_phone", "label": "رقم الهاتف المرتبط بالحساب", "type": "tel", "required": true, "placeholder": "الرقم المسجَّل في الحساب"},
-        {"key": "lost_email", "label": "الإيميل الضائع أو المنسي أو المسروق", "type": "text", "required": true, "placeholder": "اكتب ما تتذكره منه"},
-        {"key": "old_invoice", "label": "فاتورة قديمة إن وُجدت (تسرّع الإجراء)", "type": "text", "required": false, "placeholder": "رقمها أو تفاصيلها، وأرفق صورتها في واتساب"}
+        {
+          "key": "name",
+          "label": "الاسم الكامل",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب اسمك"
+        },
+        {
+          "key": "phone",
+          "label": "رقم هاتفك للتواصل",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "whatsapp",
+          "label": "رقم الواتساب",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "kit",
+          "label": "رقم الطبق (KIT) — من ملصق الكرتون",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب الرقم، وأرفق صورة الملصق في واتساب"
+        },
+        {
+          "key": "serial",
+          "label": "الرقم التسلسلي — من الطبق نفسه",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب الرقم، وأرفق صورته من الطبق في واتساب"
+        },
+        {
+          "key": "account_name",
+          "label": "الاسم المسجَّل به حساب الجهاز",
+          "type": "text",
+          "required": true,
+          "placeholder": "الاسم كما يظهر في الحساب"
+        },
+        {
+          "key": "account_number",
+          "label": "رقم الحساب",
+          "type": "text",
+          "required": true,
+          "placeholder": "رقم حساب ستارلينك"
+        },
+        {
+          "key": "card_last4",
+          "label": "آخر 4 أرقام من البطاقة المرتبطة بالحساب أو المستخدمة في التفعيل",
+          "type": "text",
+          "required": true,
+          "placeholder": "مثال: 1234"
+        },
+        {
+          "key": "activation_country",
+          "label": "دولة التفعيل أو عنوان الشحن",
+          "type": "text",
+          "required": true,
+          "placeholder": "مثال: السعودية"
+        },
+        {
+          "key": "account_phone",
+          "label": "رقم الهاتف المرتبط بالحساب",
+          "type": "tel",
+          "required": true,
+          "placeholder": "الرقم المسجَّل في الحساب"
+        },
+        {
+          "key": "lost_email",
+          "label": "الإيميل الضائع أو المنسي أو المسروق",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب ما تتذكره منه"
+        },
+        {
+          "key": "old_invoice",
+          "label": "فاتورة قديمة إن وُجدت (تسرّع الإجراء)",
+          "type": "text",
+          "required": false,
+          "placeholder": "رقمها أو تفاصيلها، وأرفق صورتها في واتساب"
+        }
       ]
     },
     {
@@ -35,10 +108,41 @@
       "desc": "حل مشاكل توثيق الهوية في حساب ستارلينك الخاص بك.",
       "price": null,
       "fields": [
-        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
-        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
-        {"key": "email", "label": "البريد الإلكتروني لحساب ستارلينك", "type": "email", "required": true, "placeholder": "بريد الحساب فقط"},
-        {"key": "details", "label": "وصف المشكلة", "type": "textarea", "required": true, "placeholder": "اشرح لنا المشكلة التي تظهر لك"}
+        {
+          "key": "name",
+          "label": "الاسم الكامل",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب اسمك"
+        },
+        {
+          "key": "phone",
+          "label": "رقم الهاتف",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "whatsapp",
+          "label": "رقم الواتساب",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "email",
+          "label": "البريد الإلكتروني لحساب ستارلينك",
+          "type": "email",
+          "required": true,
+          "placeholder": "بريد الحساب فقط"
+        },
+        {
+          "key": "details",
+          "label": "وصف المشكلة",
+          "type": "textarea",
+          "required": true,
+          "placeholder": "اشرح لنا المشكلة التي تظهر لك"
+        }
       ]
     },
     {
@@ -49,11 +153,48 @@
       "desc": "أرهقتك الفواتير العالية؟ نساعدك في معالجتها وتصفيرها.",
       "price": null,
       "fields": [
-        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
-        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
-        {"key": "email", "label": "البريد الإلكتروني لحساب ستارلينك", "type": "email", "required": true, "placeholder": "بريد الحساب فقط"},
-        {"key": "amount", "label": "قيمة الفاتورة الحالية (إن عرفتها)", "type": "text", "required": false, "placeholder": "اختياري"},
-        {"key": "notes", "label": "ملاحظات (اختياري)", "type": "textarea", "required": false, "placeholder": "أي تفاصيل إضافية"}
+        {
+          "key": "name",
+          "label": "الاسم الكامل",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب اسمك"
+        },
+        {
+          "key": "phone",
+          "label": "رقم الهاتف",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "whatsapp",
+          "label": "رقم الواتساب",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "email",
+          "label": "البريد الإلكتروني لحساب ستارلينك",
+          "type": "email",
+          "required": true,
+          "placeholder": "بريد الحساب فقط"
+        },
+        {
+          "key": "amount",
+          "label": "قيمة الفاتورة الحالية (إن عرفتها)",
+          "type": "text",
+          "required": false,
+          "placeholder": "اختياري"
+        },
+        {
+          "key": "notes",
+          "label": "ملاحظات (اختياري)",
+          "type": "textarea",
+          "required": false,
+          "placeholder": "أي تفاصيل إضافية"
+        }
       ]
     },
     {
@@ -64,10 +205,41 @@
       "desc": "تسديد فواتير Starlink بسرعة وأمان وبسعر رمزي منافس.",
       "price": null,
       "fields": [
-        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
-        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
-        {"key": "email", "label": "البريد الإلكتروني لحساب ستارلينك", "type": "email", "required": true, "placeholder": "بريد الحساب فقط"},
-        {"key": "notes", "label": "ملاحظات (اختياري)", "type": "textarea", "required": false, "placeholder": "مثال: قيمة الفاتورة إن ظهرت لك"}
+        {
+          "key": "name",
+          "label": "الاسم الكامل",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب اسمك"
+        },
+        {
+          "key": "phone",
+          "label": "رقم الهاتف",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "whatsapp",
+          "label": "رقم الواتساب",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "email",
+          "label": "البريد الإلكتروني لحساب ستارلينك",
+          "type": "email",
+          "required": true,
+          "placeholder": "بريد الحساب فقط"
+        },
+        {
+          "key": "notes",
+          "label": "ملاحظات (اختياري)",
+          "type": "textarea",
+          "required": false,
+          "placeholder": "مثال: قيمة الفاتورة إن ظهرت لك"
+        }
       ]
     },
     {
@@ -78,11 +250,48 @@
       "desc": "تسجيل جهازك الجديد وتفعيل العروض الحصرية المتاحة.",
       "price": null,
       "fields": [
-        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
-        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
-        {"key": "email", "label": "البريد الإلكتروني", "type": "email", "required": true, "placeholder": "example@mail.com"},
-        {"key": "kit", "label": "رقم الطبق (KIT) أو الرقم التسلسلي", "type": "text", "required": true, "placeholder": "موجود على الجهاز أو العلبة"},
-        {"key": "state", "label": "الدولة المراد النقل عليها والتسجيل عليها", "type": "text", "required": true, "placeholder": "مثال: مصر"}
+        {
+          "key": "name",
+          "label": "الاسم الكامل",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب اسمك"
+        },
+        {
+          "key": "phone",
+          "label": "رقم الهاتف",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "whatsapp",
+          "label": "رقم الواتساب",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "email",
+          "label": "البريد الإلكتروني",
+          "type": "email",
+          "required": true,
+          "placeholder": "example@mail.com"
+        },
+        {
+          "key": "kit",
+          "label": "رقم الطبق (KIT) أو الرقم التسلسلي",
+          "type": "text",
+          "required": true,
+          "placeholder": "موجود على الجهاز أو العلبة"
+        },
+        {
+          "key": "state",
+          "label": "الدولة المراد النقل عليها والتسجيل عليها",
+          "type": "text",
+          "required": true,
+          "placeholder": "مثال: مصر"
+        }
       ]
     },
     {
@@ -93,10 +302,41 @@
       "desc": "إدارة تامة لأجهزتك المتعددة: متابعة، سداد، وتجديد شهري.",
       "price": null,
       "fields": [
-        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
-        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
-        {"key": "count", "label": "عدد الأجهزة", "type": "number", "required": true, "placeholder": "مثال: 3"},
-        {"key": "details", "label": "تفاصيل إضافية", "type": "textarea", "required": false, "placeholder": "أخبرنا عن وضع أجهزتك الحالي"}
+        {
+          "key": "name",
+          "label": "الاسم الكامل",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب اسمك"
+        },
+        {
+          "key": "phone",
+          "label": "رقم الهاتف",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "whatsapp",
+          "label": "رقم الواتساب",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "count",
+          "label": "عدد الأجهزة",
+          "type": "number",
+          "required": true,
+          "placeholder": "مثال: 3"
+        },
+        {
+          "key": "details",
+          "label": "تفاصيل إضافية",
+          "type": "textarea",
+          "required": false,
+          "placeholder": "أخبرنا عن وضع أجهزتك الحالي"
+        }
       ]
     },
     {
@@ -107,10 +347,41 @@
       "desc": "نقل جهازك القديم إلى دولة بأسعار اشتراك أرخص لتوفير أكبر.",
       "price": null,
       "fields": [
-        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
-        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
-        {"key": "kit", "label": "رقم الطبق (KIT) أو الرقم التسلسلي", "type": "text", "required": true, "placeholder": "موجود على الجهاز أو العلبة"},
-        {"key": "notes", "label": "ملاحظات (اختياري)", "type": "textarea", "required": false, "placeholder": "أي تفاصيل إضافية"}
+        {
+          "key": "name",
+          "label": "الاسم الكامل",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب اسمك"
+        },
+        {
+          "key": "phone",
+          "label": "رقم الهاتف",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "whatsapp",
+          "label": "رقم الواتساب",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "kit",
+          "label": "رقم الطبق (KIT) أو الرقم التسلسلي",
+          "type": "text",
+          "required": true,
+          "placeholder": "موجود على الجهاز أو العلبة"
+        },
+        {
+          "key": "notes",
+          "label": "ملاحظات (اختياري)",
+          "type": "textarea",
+          "required": false,
+          "placeholder": "أي تفاصيل إضافية"
+        }
       ]
     },
     {
@@ -121,10 +392,41 @@
       "desc": "نسيت كلمة سر حسابك؟ نساعدك في استعادتها.",
       "price": null,
       "fields": [
-        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
-        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
-        {"key": "email", "label": "البريد الإلكتروني لحساب ستارلينك", "type": "email", "required": true, "placeholder": "بريد الحساب فقط"},
-        {"key": "notes", "label": "ملاحظات (اختياري)", "type": "textarea", "required": false, "placeholder": "أي تفاصيل إضافية"}
+        {
+          "key": "name",
+          "label": "الاسم الكامل",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب اسمك"
+        },
+        {
+          "key": "phone",
+          "label": "رقم الهاتف",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "whatsapp",
+          "label": "رقم الواتساب",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "email",
+          "label": "البريد الإلكتروني لحساب ستارلينك",
+          "type": "email",
+          "required": true,
+          "placeholder": "بريد الحساب فقط"
+        },
+        {
+          "key": "notes",
+          "label": "ملاحظات (اختياري)",
+          "type": "textarea",
+          "required": false,
+          "placeholder": "أي تفاصيل إضافية"
+        }
       ]
     },
     {
@@ -135,10 +437,41 @@
       "desc": "حسابك معطل؟ نعيد فتحه وتفعيله في أسرع وقت.",
       "price": null,
       "fields": [
-        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
-        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
-        {"key": "email", "label": "البريد الإلكتروني لحساب ستارلينك", "type": "email", "required": true, "placeholder": "بريد الحساب فقط"},
-        {"key": "details", "label": "وصف المشكلة", "type": "textarea", "required": true, "placeholder": "متى تعطل الحساب وماذا يظهر لك؟"}
+        {
+          "key": "name",
+          "label": "الاسم الكامل",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب اسمك"
+        },
+        {
+          "key": "phone",
+          "label": "رقم الهاتف",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "whatsapp",
+          "label": "رقم الواتساب",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "email",
+          "label": "البريد الإلكتروني لحساب ستارلينك",
+          "type": "email",
+          "required": true,
+          "placeholder": "بريد الحساب فقط"
+        },
+        {
+          "key": "details",
+          "label": "وصف المشكلة",
+          "type": "textarea",
+          "required": true,
+          "placeholder": "متى تعطل الحساب وماذا يظهر لك؟"
+        }
       ]
     },
     {
@@ -149,12 +482,62 @@
       "desc": "اشترِ USDT بسهولة واستلمه على محفظتك بعد تأكيد الطلب.",
       "price": null,
       "fields": [
-        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
-        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
-        {"key": "amount", "label": "الكمية (USDT)", "type": "number", "required": true, "placeholder": "مثال: 100"},
-        {"key": "network", "label": "الشبكة", "type": "select", "required": true, "options": ["TRC20", "BEP20", "Aptos", "Plasma", "شبكة أخرى"]},
-        {"key": "wallet", "label": "عنوان محفظتك (العام فقط)", "type": "text", "required": true, "placeholder": "العنوان العام لاستلام الرصيد"},
-        {"key": "pay_method", "label": "طريقة الدفع المفضلة", "type": "select", "required": true, "options": ["بنكك", "فوري", "كاش", "مشرق", "ساهل", "شام كاش", "أخرى"]}
+        {
+          "key": "name",
+          "label": "الاسم الكامل",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب اسمك"
+        },
+        {
+          "key": "phone",
+          "label": "رقم الهاتف",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "amount",
+          "label": "الكمية (USDT)",
+          "type": "number",
+          "required": true,
+          "placeholder": "مثال: 100"
+        },
+        {
+          "key": "network",
+          "label": "الشبكة",
+          "type": "select",
+          "required": true,
+          "options": [
+            "TRC20",
+            "BEP20",
+            "Aptos",
+            "Plasma",
+            "شبكة أخرى"
+          ]
+        },
+        {
+          "key": "wallet",
+          "label": "عنوان محفظتك (العام فقط)",
+          "type": "text",
+          "required": true,
+          "placeholder": "العنوان العام لاستلام الرصيد"
+        },
+        {
+          "key": "pay_method",
+          "label": "طريقة الدفع المفضلة",
+          "type": "select",
+          "required": true,
+          "options": [
+            "بنكك",
+            "فوري",
+            "كاش",
+            "مشرق",
+            "ساهل",
+            "شام كاش",
+            "أخرى"
+          ]
+        }
       ]
     },
     {
@@ -165,11 +548,55 @@
       "desc": "بِع رصيدك من USDT واستلم قيمته بالطريقة التي تناسبك.",
       "price": null,
       "fields": [
-        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
-        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
-        {"key": "amount", "label": "الكمية (USDT)", "type": "number", "required": true, "placeholder": "مثال: 100"},
-        {"key": "network", "label": "الشبكة", "type": "select", "required": true, "options": ["TRC20", "BEP20", "Aptos", "Plasma", "شبكة أخرى"]},
-        {"key": "receive_method", "label": "طريقة استلام القيمة", "type": "select", "required": true, "options": ["بنكك", "فوري", "كاش", "مشرق", "ساهل", "شام كاش", "أخرى"]}
+        {
+          "key": "name",
+          "label": "الاسم الكامل",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب اسمك"
+        },
+        {
+          "key": "phone",
+          "label": "رقم الهاتف",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "amount",
+          "label": "الكمية (USDT)",
+          "type": "number",
+          "required": true,
+          "placeholder": "مثال: 100"
+        },
+        {
+          "key": "network",
+          "label": "الشبكة",
+          "type": "select",
+          "required": true,
+          "options": [
+            "TRC20",
+            "BEP20",
+            "Aptos",
+            "Plasma",
+            "شبكة أخرى"
+          ]
+        },
+        {
+          "key": "receive_method",
+          "label": "طريقة استلام القيمة",
+          "type": "select",
+          "required": true,
+          "options": [
+            "بنكك",
+            "فوري",
+            "كاش",
+            "مشرق",
+            "ساهل",
+            "شام كاش",
+            "أخرى"
+          ]
+        }
       ]
     },
     {
@@ -180,11 +607,47 @@
       "desc": "تحويل USDT بين المحافظ بسرعة وأمان بعد تأكيد التفاصيل.",
       "price": null,
       "fields": [
-        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
-        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
-        {"key": "amount", "label": "الكمية (USDT)", "type": "number", "required": true, "placeholder": "مثال: 100"},
-        {"key": "network", "label": "الشبكة", "type": "select", "required": true, "options": ["TRC20", "BEP20", "Aptos", "Plasma", "شبكة أخرى"]},
-        {"key": "dest_wallet", "label": "عنوان المحفظة المستلمة (العام فقط)", "type": "text", "required": true, "placeholder": "العنوان العام للجهة المستلمة"}
+        {
+          "key": "name",
+          "label": "الاسم الكامل",
+          "type": "text",
+          "required": true,
+          "placeholder": "اكتب اسمك"
+        },
+        {
+          "key": "phone",
+          "label": "رقم الهاتف",
+          "type": "tel",
+          "required": true,
+          "placeholder": "09XXXXXXXX"
+        },
+        {
+          "key": "amount",
+          "label": "الكمية (USDT)",
+          "type": "number",
+          "required": true,
+          "placeholder": "مثال: 100"
+        },
+        {
+          "key": "network",
+          "label": "الشبكة",
+          "type": "select",
+          "required": true,
+          "options": [
+            "TRC20",
+            "BEP20",
+            "Aptos",
+            "Plasma",
+            "شبكة أخرى"
+          ]
+        },
+        {
+          "key": "dest_wallet",
+          "label": "عنوان المحفظة المستلمة (العام فقط)",
+          "type": "text",
+          "required": true,
+          "placeholder": "العنوان العام للجهة المستلمة"
+        }
       ]
     }
   ]
