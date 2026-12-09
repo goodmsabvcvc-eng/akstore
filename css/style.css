@@ -312,12 +312,18 @@ section{padding:4.5rem 0}
 .contact-text p{color:var(--muted);max-width:30rem}
 .contact-hours{color:var(--turq);font-weight:700;font-size:.92rem}
 .contact-actions{display:flex;gap:.8rem;flex-wrap:wrap}
-.btn-instagram{
-  background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF);color:#fff;font-weight:800;
-  box-shadow:0 8px 24px rgba(221,42,123,.3);
+.social-icons{display:flex;gap:.7rem;align-items:center}
+.social-icon{
+  width:46px;height:46px;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;
+  color:#fff;border:1px solid transparent;flex:none;
+  transition:transform .2s,box-shadow .2s;
 }
-.btn-instagram:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(221,42,123,.45)}
-.btn-instagram svg{width:20px;height:20px}
+.social-icon svg{width:22px;height:22px}
+.social-icon.ig{background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF);box-shadow:0 6px 18px rgba(221,42,123,.3)}
+.social-icon.fb{background:#1877F2;box-shadow:0 6px 18px rgba(24,119,242,.35)}
+.social-icon:hover{transform:translateY(-2px)}
+.social-icon.ig:hover{box-shadow:0 10px 24px rgba(221,42,123,.45)}
+.social-icon.fb:hover{box-shadow:0 10px 24px rgba(24,119,242,.5)}
 .footer-ig{color:var(--muted);display:inline-flex;transition:color .2s}
 .footer-ig:hover{color:var(--turq)}
 
