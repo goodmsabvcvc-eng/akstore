@@ -101,6 +101,9 @@
 
   function buildForm() {
     form.innerHTML = "";
+    if (state.service.note) {
+      form.appendChild(el("div", "form-note", state.service.note));
+    }
     state.service.fields.forEach(function (f) {
       var wrap = el("div", "field");
       wrap.dataset.key = f.key;

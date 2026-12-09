@@ -12,12 +12,19 @@
       "name": "استعادة الإيميل الضائع",
       "desc": "حل مشكلة الإيميل الضائع أو المنسي أو المسروق واستعادة الوصول لحسابك.",
       "price": null,
+      "note": "الصور لا تُرفق في هذا النموذج: بعد أن يفتح واتساب، أرفق في المحادثة صورة ملصق الكرتون، وصورة الرقم التسلسلي من الطبق، وصورة الفاتورة إن توفّرت.",
       "fields": [
         {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
-        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
-        {"key": "kit", "label": "رقم الطبق (KIT) أو الرقم التسلسلي", "type": "text", "required": true, "placeholder": "موجود على الجهاز أو العلبة"},
-        {"key": "lost_email", "label": "البريد المفقود (إن كنت تتذكره)", "type": "text", "required": false, "placeholder": "اختياري"},
-        {"key": "notes", "label": "ملاحظات (اختياري)", "type": "textarea", "required": false, "placeholder": "أي تفاصيل إضافية"}
+        {"key": "phone", "label": "رقم هاتفك للتواصل", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
+        {"key": "kit", "label": "رقم الطبق (KIT) — من ملصق الكرتون", "type": "text", "required": true, "placeholder": "اكتب الرقم، وأرفق صورة الملصق في واتساب"},
+        {"key": "serial", "label": "الرقم التسلسلي — من الطبق نفسه", "type": "text", "required": true, "placeholder": "اكتب الرقم، وأرفق صورته من الطبق في واتساب"},
+        {"key": "account_name", "label": "الاسم المسجَّل به حساب الجهاز", "type": "text", "required": true, "placeholder": "الاسم كما يظهر في الحساب"},
+        {"key": "account_number", "label": "رقم الحساب", "type": "text", "required": true, "placeholder": "رقم حساب ستارلينك"},
+        {"key": "card_last4", "label": "آخر 4 أرقام من البطاقة المرتبطة بالحساب أو المستخدمة في التفعيل", "type": "text", "required": true, "placeholder": "مثال: 1234"},
+        {"key": "activation_country", "label": "دولة التفعيل أو عنوان الشحن", "type": "text", "required": true, "placeholder": "مثال: السعودية"},
+        {"key": "account_phone", "label": "رقم الهاتف المرتبط بالحساب", "type": "tel", "required": true, "placeholder": "الرقم المسجَّل في الحساب"},
+        {"key": "lost_email", "label": "الإيميل الضائع أو المنسي أو المسروق", "type": "text", "required": true, "placeholder": "اكتب ما تتذكره منه"},
+        {"key": "old_invoice", "label": "فاتورة قديمة إن وُجدت (تسرّع الإجراء)", "type": "text", "required": false, "placeholder": "رقمها أو تفاصيلها، وأرفق صورتها في واتساب"}
       ]
     },
     {
