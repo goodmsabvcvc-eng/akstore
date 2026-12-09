@@ -75,7 +75,7 @@
         {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
         {"key": "email", "label": "البريد الإلكتروني", "type": "email", "required": true, "placeholder": "example@mail.com"},
         {"key": "kit", "label": "رقم الطبق (KIT) أو الرقم التسلسلي", "type": "text", "required": true, "placeholder": "موجود على الجهاز أو العلبة"},
-        {"key": "state", "label": "الولاية / المدينة", "type": "text", "required": true, "placeholder": "مثال: الخرطوم"}
+        {"key": "state", "label": "الدولة المراد النقل عليها والتسجيل عليها", "type": "text", "required": true, "placeholder": "مثال: مصر"}
       ]
     },
     {
@@ -145,9 +145,9 @@
         {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
         {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
         {"key": "amount", "label": "الكمية (USDT)", "type": "number", "required": true, "placeholder": "مثال: 100"},
-        {"key": "network", "label": "الشبكة", "type": "select", "required": true, "options": ["TRC20", "BEP20", "شبكة أخرى"]},
+        {"key": "network", "label": "الشبكة", "type": "select", "required": true, "options": ["TRC20", "BEP20", "Aptos", "Plasma", "شبكة أخرى"]},
         {"key": "wallet", "label": "عنوان محفظتك (العام فقط)", "type": "text", "required": true, "placeholder": "العنوان العام لاستلام الرصيد"},
-        {"key": "pay_method", "label": "طريقة الدفع المفضلة", "type": "select", "required": true, "options": ["تحويل بنكي", "بنكك", "كاش", "أخرى"]}
+        {"key": "pay_method", "label": "طريقة الدفع المفضلة", "type": "select", "required": true, "options": ["بنكك", "فوري", "كاش", "مشرق", "ساهل", "شام كاش", "أخرى"]}
       ]
     },
     {
@@ -161,8 +161,8 @@
         {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
         {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
         {"key": "amount", "label": "الكمية (USDT)", "type": "number", "required": true, "placeholder": "مثال: 100"},
-        {"key": "network", "label": "الشبكة", "type": "select", "required": true, "options": ["TRC20", "BEP20", "شبكة أخرى"]},
-        {"key": "receive_method", "label": "طريقة استلام القيمة", "type": "select", "required": true, "options": ["تحويل بنكي", "بنكك", "كاش", "أخرى"]}
+        {"key": "network", "label": "الشبكة", "type": "select", "required": true, "options": ["TRC20", "BEP20", "Aptos", "Plasma", "شبكة أخرى"]},
+        {"key": "receive_method", "label": "طريقة استلام القيمة", "type": "select", "required": true, "options": ["بنكك", "فوري", "كاش", "مشرق", "ساهل", "شام كاش", "أخرى"]}
       ]
     },
     {
@@ -176,7 +176,7 @@
         {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
         {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
         {"key": "amount", "label": "الكمية (USDT)", "type": "number", "required": true, "placeholder": "مثال: 100"},
-        {"key": "network", "label": "الشبكة", "type": "select", "required": true, "options": ["TRC20", "BEP20", "شبكة أخرى"]},
+        {"key": "network", "label": "الشبكة", "type": "select", "required": true, "options": ["TRC20", "BEP20", "Aptos", "Plasma", "شبكة أخرى"]},
         {"key": "dest_wallet", "label": "عنوان المحفظة المستلمة (العام فقط)", "type": "text", "required": true, "placeholder": "العنوان العام للجهة المستلمة"}
       ]
     }
