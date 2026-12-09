@@ -1,0 +1,184 @@
+{
+  "brand": "AK Store",
+  "tagline": "Starlink & USDT Services",
+  "whatsapp": "249918827038",
+  "slogan": "لا تشيل هم الإنترنت.. خلك دايم متصل",
+  "workingHours": "متاحون على مدار اليوم لاستقبال طلباتك",
+  "services": [
+    {
+      "id": "starlink-email-recovery",
+      "category": "starlink",
+      "icon": "mail",
+      "name": "استعادة الإيميل الضائع",
+      "desc": "حل مشكلة الإيميل الضائع أو المنسي أو المسروق واستعادة الوصول لحسابك.",
+      "price": null,
+      "fields": [
+        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
+        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
+        {"key": "kit", "label": "رقم الطبق (KIT) أو الرقم التسلسلي", "type": "text", "required": true, "placeholder": "موجود على الجهاز أو العلبة"},
+        {"key": "lost_email", "label": "البريد المفقود (إن كنت تتذكره)", "type": "text", "required": false, "placeholder": "اختياري"},
+        {"key": "notes", "label": "ملاحظات (اختياري)", "type": "textarea", "required": false, "placeholder": "أي تفاصيل إضافية"}
+      ]
+    },
+    {
+      "id": "starlink-id-issue",
+      "category": "starlink",
+      "icon": "idcard",
+      "name": "حل مشكلة الهوية",
+      "desc": "حل مشاكل توثيق الهوية في حساب ستارلينك الخاص بك.",
+      "price": null,
+      "fields": [
+        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
+        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
+        {"key": "email", "label": "البريد الإلكتروني لحساب ستارلينك", "type": "email", "required": true, "placeholder": "بريد الحساب فقط"},
+        {"key": "details", "label": "وصف المشكلة", "type": "textarea", "required": true, "placeholder": "اشرح لنا المشكلة التي تظهر لك"}
+      ]
+    },
+    {
+      "id": "starlink-bill-reduction",
+      "category": "starlink",
+      "icon": "billdown",
+      "name": "تصفير الفواتير العالية والمدبّلة",
+      "desc": "أرهقتك الفواتير العالية؟ نساعدك في معالجتها وتصفيرها.",
+      "price": null,
+      "fields": [
+        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
+        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
+        {"key": "email", "label": "البريد الإلكتروني لحساب ستارلينك", "type": "email", "required": true, "placeholder": "بريد الحساب فقط"},
+        {"key": "amount", "label": "قيمة الفاتورة الحالية (إن عرفتها)", "type": "text", "required": false, "placeholder": "اختياري"},
+        {"key": "notes", "label": "ملاحظات (اختياري)", "type": "textarea", "required": false, "placeholder": "أي تفاصيل إضافية"}
+      ]
+    },
+    {
+      "id": "starlink-billing",
+      "category": "starlink",
+      "icon": "bill",
+      "name": "سداد الفواتير بسعر رمزي",
+      "desc": "تسديد فواتير Starlink بسرعة وأمان وبسعر رمزي منافس.",
+      "price": null,
+      "fields": [
+        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
+        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
+        {"key": "email", "label": "البريد الإلكتروني لحساب ستارلينك", "type": "email", "required": true, "placeholder": "بريد الحساب فقط"},
+        {"key": "notes", "label": "ملاحظات (اختياري)", "type": "textarea", "required": false, "placeholder": "مثال: قيمة الفاتورة إن ظهرت لك"}
+      ]
+    },
+    {
+      "id": "starlink-activation",
+      "category": "starlink",
+      "icon": "box",
+      "name": "تسجيل أجهزة جديدة وتفعيل العروض الحصرية",
+      "desc": "تسجيل جهازك الجديد وتفعيل العروض الحصرية المتاحة.",
+      "price": null,
+      "fields": [
+        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
+        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
+        {"key": "email", "label": "البريد الإلكتروني", "type": "email", "required": true, "placeholder": "example@mail.com"},
+        {"key": "kit", "label": "رقم الطبق (KIT) أو الرقم التسلسلي", "type": "text", "required": true, "placeholder": "موجود على الجهاز أو العلبة"},
+        {"key": "state", "label": "الولاية / المدينة", "type": "text", "required": true, "placeholder": "مثال: الخرطوم"}
+      ]
+    },
+    {
+      "id": "starlink-management",
+      "category": "starlink",
+      "icon": "devices",
+      "name": "إدارة كاملة لمجموعة أجهزة على مدار الشهر",
+      "desc": "إدارة تامة لأجهزتك المتعددة: متابعة، سداد، وتجديد شهري.",
+      "price": null,
+      "fields": [
+        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
+        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
+        {"key": "count", "label": "عدد الأجهزة", "type": "number", "required": true, "placeholder": "مثال: 3"},
+        {"key": "details", "label": "تفاصيل إضافية", "type": "textarea", "required": false, "placeholder": "أخبرنا عن وضع أجهزتك الحالي"}
+      ]
+    },
+    {
+      "id": "starlink-country-transfer",
+      "category": "starlink",
+      "icon": "swap",
+      "name": "نقل الأجهزة القديمة إلى دول أرخص",
+      "desc": "نقل جهازك القديم إلى دولة بأسعار اشتراك أرخص لتوفير أكبر.",
+      "price": null,
+      "fields": [
+        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
+        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
+        {"key": "kit", "label": "رقم الطبق (KIT) أو الرقم التسلسلي", "type": "text", "required": true, "placeholder": "موجود على الجهاز أو العلبة"},
+        {"key": "notes", "label": "ملاحظات (اختياري)", "type": "textarea", "required": false, "placeholder": "أي تفاصيل إضافية"}
+      ]
+    },
+    {
+      "id": "starlink-password-recovery",
+      "category": "starlink",
+      "icon": "key",
+      "name": "استعادة كلمة السر",
+      "desc": "نسيت كلمة سر حسابك؟ نساعدك في استعادتها.",
+      "price": null,
+      "fields": [
+        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
+        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
+        {"key": "email", "label": "البريد الإلكتروني لحساب ستارلينك", "type": "email", "required": true, "placeholder": "بريد الحساب فقط"},
+        {"key": "notes", "label": "ملاحظات (اختياري)", "type": "textarea", "required": false, "placeholder": "أي تفاصيل إضافية"}
+      ]
+    },
+    {
+      "id": "starlink-reactivate",
+      "category": "starlink",
+      "icon": "power",
+      "name": "فتح الحساب المعطل فوراً",
+      "desc": "حسابك معطل؟ نعيد فتحه وتفعيله في أسرع وقت.",
+      "price": null,
+      "fields": [
+        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
+        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
+        {"key": "email", "label": "البريد الإلكتروني لحساب ستارلينك", "type": "email", "required": true, "placeholder": "بريد الحساب فقط"},
+        {"key": "details", "label": "وصف المشكلة", "type": "textarea", "required": true, "placeholder": "متى تعطل الحساب وماذا يظهر لك؟"}
+      ]
+    },
+    {
+      "id": "usdt-buy",
+      "category": "usdt",
+      "icon": "buy",
+      "name": "شراء USDT",
+      "desc": "اشترِ USDT بسهولة واستلمه على محفظتك بعد تأكيد الطلب.",
+      "price": null,
+      "fields": [
+        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
+        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
+        {"key": "amount", "label": "الكمية (USDT)", "type": "number", "required": true, "placeholder": "مثال: 100"},
+        {"key": "network", "label": "الشبكة", "type": "select", "required": true, "options": ["TRC20", "BEP20", "شبكة أخرى"]},
+        {"key": "wallet", "label": "عنوان محفظتك (العام فقط)", "type": "text", "required": true, "placeholder": "العنوان العام لاستلام الرصيد"},
+        {"key": "pay_method", "label": "طريقة الدفع المفضلة", "type": "select", "required": true, "options": ["تحويل بنكي", "بنكك", "كاش", "أخرى"]}
+      ]
+    },
+    {
+      "id": "usdt-sell",
+      "category": "usdt",
+      "icon": "sell",
+      "name": "بيع USDT",
+      "desc": "بِع رصيدك من USDT واستلم قيمته بالطريقة التي تناسبك.",
+      "price": null,
+      "fields": [
+        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
+        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
+        {"key": "amount", "label": "الكمية (USDT)", "type": "number", "required": true, "placeholder": "مثال: 100"},
+        {"key": "network", "label": "الشبكة", "type": "select", "required": true, "options": ["TRC20", "BEP20", "شبكة أخرى"]},
+        {"key": "receive_method", "label": "طريقة استلام القيمة", "type": "select", "required": true, "options": ["تحويل بنكي", "بنكك", "كاش", "أخرى"]}
+      ]
+    },
+    {
+      "id": "usdt-transfer",
+      "category": "usdt",
+      "icon": "swap",
+      "name": "تحويل USDT",
+      "desc": "تحويل USDT بين المحافظ بسرعة وأمان بعد تأكيد التفاصيل.",
+      "price": null,
+      "fields": [
+        {"key": "name", "label": "الاسم الكامل", "type": "text", "required": true, "placeholder": "اكتب اسمك"},
+        {"key": "phone", "label": "رقم الهاتف", "type": "tel", "required": true, "placeholder": "09XXXXXXXX"},
+        {"key": "amount", "label": "الكمية (USDT)", "type": "number", "required": true, "placeholder": "مثال: 100"},
+        {"key": "network", "label": "الشبكة", "type": "select", "required": true, "options": ["TRC20", "BEP20", "شبكة أخرى"]},
+        {"key": "dest_wallet", "label": "عنوان المحفظة المستلمة (العام فقط)", "type": "text", "required": true, "placeholder": "العنوان العام للجهة المستلمة"}
+      ]
+    }
+  ]
+}
